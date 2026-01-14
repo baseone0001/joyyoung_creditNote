@@ -1,0 +1,528 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "標楷體";
+  src: url("../font/kaiu.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "標楷體", Arial, sans-serif;
+  padding: 20px;
+}
+.form-A4 {
+  width: 21cm;
+  height: 29cm;
+  margin: 0 auto;
+  border: 2px solid #000;
+  padding: 1cm;
+}
+.form-A5 {
+  width: 21cm;
+  height: 14.8cm;
+  margin: 0 auto;
+  border: 2px solid #000;
+  padding: 0.3cm 1cm;
+}
+.fromA5-test {
+  width: 21cm;
+  height: 14.8cm;
+  border: 1px dashed rgb(147, 146, 146);
+  position: absolute;
+  margin: 0 auto;
+  z-index: -1;
+}
+
+.form-container {
+  margin: 0 auto;
+  padding: 0;
+}
+
+.company-header {
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.header-section {
+  display: flex;
+  border-bottom: 1px solid #000;
+}
+
+.left-header {
+  flex: 1;
+  border-right: 1px solid #000;
+  height: 90px;
+}
+
+.right-header {
+  flex: 1.2;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header-row {
+  display: flex;
+  height: 100%;
+  /* min-height: 40px; */
+}
+
+.header-row-last {
+  border-bottom: none;
+}
+
+.header-label {
+  height: 100%;
+  flex: 1;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-direction: column;
+  flex: 1.5;
+  border-right: 1px solid #000;
+}
+
+.header-title-label {
+  flex: 1;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #000;
+}
+
+.header-content {
+  flex: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-direction: column;
+}
+
+.header-content-label {
+  flex: 1;
+  width: 100%;
+  text-align: start;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  border-bottom: 1px solid #000;
+  padding-left: 2px;
+}
+
+.header-content-wide {
+  flex: 2;
+}
+
+.form-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.document-number {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.date {
+  font-size: 12px;
+  text-align: right;
+}
+
+.table-header {
+  display: flex;
+  border-bottom: 1px solid #000;
+  border-right: 1px solid #000;
+}
+
+.column-headers {
+  display: flex;
+  width: 100%;
+}
+
+.col-group-1 {
+  flex: 0 0 150px;
+  border-right: 1px solid #000;
+}
+
+.col-group-2 {
+  flex: 0 0 503px;
+  border-right: 1px solid #000;
+}
+
+.col-group-3 {
+  flex: 0 0 60px;
+}
+
+.header-group {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+  height: 80px;
+}
+
+.sub-headers {
+  display: flex;
+  height: 100%;
+  border-top: 1px solid #000;
+  margin-top: 5px;
+}
+
+.sub-header {
+  flex: 1;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sub-header-2 {
+  flex: 2;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sub-header-3 {
+  flex: 3;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sub-header-4 {
+  flex: 4;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sub-header-6 {
+  flex: 6;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sub-header-13 {
+  flex: 13;
+  font-size: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sub-header-last {
+  border-right: none;
+}
+
+.table-data {
+  border-right: 1px solid #000;
+  border-left: 1px solid #000;
+}
+
+.data-row {
+  display: flex;
+
+  border-bottom: 1px solid #000;
+}
+.data-group-1 {
+  flex: 0 0 150px;
+}
+.data-group-2 {
+  flex: 0 0 503px;
+  display: flex;
+}
+.data-group-3 {
+  flex: 0 0 60px;
+  display: flex;
+}
+.data-cells {
+  display: flex;
+  height: 25px;
+}
+
+.data-cell {
+  flex: 1;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.data-cell-2 {
+  flex: 2;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.data-cell-3 {
+  flex: 3;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.data-cell-4 {
+  flex: 4;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.data-cell-6 {
+  flex: 6;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.data-cell-13 {
+  flex: 13;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.data-cell-line-A4 {
+  border-right: 1px solid #000;
+  height: 650px;
+}
+.data-cell-line-A5 {
+  border-right: 1px solid #000;
+  height: 154px;
+}
+
+.invoice-type {
+  flex: 0 0 25px;
+  justify-content: center;
+  border-right: 1px solid #000;
+}
+
+.invoice-date {
+  flex: 0 0 90px;
+  display: flex;
+}
+
+.date-part-last {
+  border-right: none;
+}
+
+.invoice-number {
+  flex: 1;
+  display: flex;
+}
+
+.invoice-prefix {
+  flex: 0 0 25px;
+  justify-content: center;
+  border-right: 1px solid #000;
+}
+
+.invoice-num {
+  flex: 1;
+  justify-content: center;
+}
+
+.product-info {
+  flex: 1;
+  display: flex;
+}
+
+.product-name {
+  flex: 2;
+  padding-left: 8px;
+}
+
+.quantity {
+  flex: 0 0 60px;
+  justify-content: center;
+  border-right: 1px solid #000;
+}
+
+.unit-price {
+  flex: 0 0 80px;
+  justify-content: flex-end;
+  border-right: 1px solid #000;
+  padding-right: 8px;
+}
+
+.amount {
+  flex: 0 0 100px;
+  justify-content: flex-end;
+  border-right: 1px solid #000;
+  padding-right: 8px;
+}
+
+.tax-amount {
+  flex: 0 0 80px;
+  justify-content: flex-end;
+  border-right: 1px solid #000;
+  padding-right: 8px;
+}
+
+.tax-type {
+  flex: 0 0 60px;
+  display: flex;
+}
+
+.tax-option {
+  flex: 1;
+  justify-content: center;
+  border-right: 1px solid #000;
+  font-size: 10px;
+}
+
+.tax-option-last {
+  border-right: none;
+}
+
+.total-row {
+  display: flex;
+  border-bottom: 1px solid #000;
+  border-right: 1px solid #000;
+  border-left: 1px solid #000;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.total-label {
+  flex: 0 0 480px;
+  padding: 8px;
+  text-align: center;
+  border-right: 1px solid #000;
+}
+
+.total-amount {
+  flex: 0 0 103px;
+  padding: 8px;
+  text-align: right;
+  border-right: 1px solid #000;
+}
+
+.total-tax {
+  flex: 0 0 70px;
+  padding: 8px;
+  text-align: right;
+  border-right: 1px solid #000;
+}
+
+.total-spacer {
+  flex: 0 0 60px;
+}
+
+.footer-section {
+  display: flex;
+  min-height: 120px;
+}
+
+.declaration {
+  flex: 1;
+  padding: 15px;
+  border-right: 1px solid #000;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.stamp-area {
+  flex: 0 0 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.stamp-header {
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 11px;
+  border-bottom: 1px solid #000;
+}
+
+.buyer-info {
+  padding: 2px 10px;
+  font-size: 11px;
+  flex: 1;
+}
+
+.buyer-row {
+  display: flex;
+  margin-bottom: 5px;
+}
+
+.buyer-label {
+  flex: 0 0 60px;
+}
+
+.buyer-content {
+  flex: 1;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.border-top {
+  border-top: 1px solid black;
+}
+.border-bottom {
+  border-bottom: 1px solid black;
+}
+.border-left {
+  border-left: 1px solid black;
+}
+.border-right {
+  border-right: 1px solid black;
+}
+.border-none {
+  border: none;
+}
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.position-relative {
+  position: relative;
+}
+.line-absolute {
+  display: flex;
+  position: absolute;
+  z-index: -1;
+}
