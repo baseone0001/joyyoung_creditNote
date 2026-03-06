@@ -1,0 +1,329 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: "標楷體";
+  src: url("../font/kaiu.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "標楷體", "微軟正黑體", sans-serif;
+  /* background: #e0e0e0; */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  background: #fff;
+  padding: 10mm 12mm;
+  font-size: 12pt;
+  color: #000;
+  border: 1px solid black;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); */
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+
+.company-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  border: 3px solid #1a6bbf;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-inner {
+  width: 36px;
+  height: 36px;
+  background: #1a6bbf;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.company-text {
+  line-height: 1.4;
+}
+
+.company-name-zh {
+  font-size: 16pt;
+  font-weight: 700;
+  color: #1a6bbf;
+  letter-spacing: 2px;
+}
+
+.company-name-en {
+  font-size: 8pt;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+.voucher-box {
+  border: 1.5px solid #000;
+  padding: 6px 12px;
+  font-size: 11pt;
+  min-width: 160px;
+  min-height: 36px;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2px 0 4px 0;
+}
+
+.contact-info {
+  font-size: 9pt;
+  color: #000;
+  /* text-decoration: underline; */
+}
+
+.main-title {
+  font-size: 24pt;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #000;
+  text-align: right;
+}
+
+.address-line {
+  font-size: 9pt;
+  margin-bottom: 1px;
+}
+
+/* Bank options */
+.bank-options {
+  border: 1.5px solid #000;
+  padding: 4px 8px;
+  font-size: 9.5pt;
+  margin-bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  align-items: center;
+}
+
+.bank-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+/* Table */
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1.5px solid #000;
+}
+
+.form-table td {
+  border: 1px solid #000;
+  padding: 4px 6px;
+  vertical-align: middle;
+}
+
+.label-cell {
+  /* background: #f5f5f5; */
+  font-weight: 500;
+  white-space: nowrap;
+  width: 80px;
+  letter-spacing: 4px;
+  text-align: justify;
+  text-align-last: justify;
+}
+
+.label-cell-wide {
+  letter-spacing: 1px;
+}
+
+.input-line {
+  border: none;
+  border-bottom: 1px solid #555;
+  width: 100%;
+  font-family: inherit;
+  font-size: 10.5pt;
+  padding: 1px 2px;
+  background: transparent;
+  outline: none;
+}
+
+.date-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10pt;
+}
+
+.date-input {
+  border: none;
+  border-bottom: 1px solid #555;
+  width: 40px;
+  text-align: center;
+  font-family: inherit;
+  font-size: 10pt;
+  outline: none;
+  background: transparent;
+}
+
+/* Red labels */
+.red-label {
+  color: #cc0000;
+  font-weight: 700;
+}
+
+.amount-cell {
+  color: #cc0000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.amount-input {
+  border: none;
+  border-bottom: 1px solid #cc0000;
+  width: 140px;
+  font-family: inherit;
+  font-size: 10.5pt;
+  color: #cc0000;
+  outline: none;
+  background: transparent;
+}
+
+.prohibit-box {
+  /* background: #fff3f3; */
+  color: #cc0000;
+  padding: 3px 8px;
+  font-size: 10pt;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.prohibit-box label {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+  width: 13px;
+  height: 13px;
+  cursor: pointer;
+  accent-color: #1a6bbf;
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.checkbox-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10pt;
+  white-space: nowrap;
+}
+
+/* Payment method section */
+.payment-section {
+  font-size: 9.5pt;
+  line-height: 1.6;
+}
+
+.payment-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.payment-option {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 3px;
+  font-size: 9.5pt;
+}
+
+/* Footer */
+.footer-row {
+  border: 1.5px solid #000;
+  border-top: none;
+  padding: 5px 8px;
+  font-size: 9.5pt;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.footer-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.sign {
+    display: flex;
+}
+
+.sign-option {
+    width: 300px;
+    height:200px;
+}
+
+.photocopy {
+    
+}
+
+.red-bold {
+  color: #cc0000;
+  font-weight: 700;
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+  .page {
+    box-shadow: none;
+    margin: 0;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}

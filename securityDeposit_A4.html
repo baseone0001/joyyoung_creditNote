@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="content-language" content="zh-TW" />
+    <title>存出保證金申請表_A4</title>
+    <link href="css/securityDepositLayout.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="css/securityDepositSetting_A4.css" rel="stylesheet" type="text/css" media="all" />
+    <style></style>
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- Header -->
+        <div class="header">
+            <div>
+                <div class="company-info">
+                    <img style="width: 300px ;" src="/img/joyyoungLOGO.png" alt="joyyoungLOGO">
+                </div>
+            </div>
+            <div class="voucher-box">傳票憑證：<span>1234561123</span></div>
+        </div>
+
+        <!-- Contact / Title -->
+        <div class="title-row">
+            <div>
+                <div class="contact-info">TEL：04-23597700　　FAX：04-23593675</div>
+                <div class="address-line" style="font-size:9.5pt;">407台中市西屯區福安五街29號</div>
+                <div class="address-line" style="font-size:9.5pt;">統一編號：28081502</div>
+            </div>
+            <div class="main-title">存出保證金申請表</div>
+        </div>
+
+        <!-- Bank options -->
+        <div class="bank-options">
+            <label><input type="checkbox">華南銀行</label>
+            <label><input type="checkbox">合作金庫</label>
+            <label><input type="checkbox">臺灣銀行</label>
+            <label><input type="checkbox">台中商銀(大雅/南投)</label>
+            <label><input type="checkbox">台中商銀個人戶(大雅)</label>
+            <label><input type="checkbox">玉山銀行</label>
+            <label><input type="checkbox">新光銀行</label>
+        </div>
+
+        <!-- Main Form Table -->
+        <table class="form-table">
+            <!-- Row 1: 機關名稱 / 申請日 -->
+            <tr>
+                <td class="label-cell" style="width:80px;">機關名稱</td>
+                <td style="width:40%;">123</td>
+                <td style="width:100px; white-space:nowrap; font-size:10pt; padding:4px 6px;">
+                    <span>申請日：</span><span>113年10月10號</span></td>
+            </tr>
+
+            <!-- Row 2: 投標截止日 / 提供日 -->
+            <tr>
+                <td class="label-cell">投標截止日</td>
+                <td>
+                    456
+                </td>
+                <td style="white-space:nowrap; font-size:10pt;"><span>提供日：</span><span>115年6月10號</span></td>
+
+            </tr>
+
+            <!-- Row 3: 案號 -->
+            <tr>
+                <td class="label-cell">案　　號</td>
+                <td colspan="3">A123456789</td>
+            </tr>
+
+            <!-- Row 4: 案名 -->
+            <tr>
+                <td class="label-cell">案　　名</td>
+                <td colspan="3">OOO</td>
+            </tr>
+
+            <!-- Row 5: 開立票據抬頭 -->
+            <tr>
+                <td class="label-cell red-label" style="letter-spacing:1px; font-size:11pt;">開立票據抬頭</td>
+                <td colspan="3">OOPOOIOOIIII有限公司</td>
+            </tr>
+
+            <!-- Row 6: 開立保證金額 -->
+            <tr>
+                <td class="label-cell red-label" style="letter-spacing:1px; font-size:11pt;">開立保證金額</td>
+                <td>
+                    <div class="amount-cell">
+                        <span>25480</span>元
+                    </div>
+                </td>
+                <td colspan="2">
+                    <div class="prohibit-box">
+                        禁止背書轉讓：
+                        <label><input type="checkbox">是</label>
+                        <label><input type="checkbox">否</label>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- Row 7: 手續費 -->
+            <tr>
+                <td class="label-cell">手　續　費</td>
+                <td colspan="3">
+                    $<span>412321516</span>元（行政部填寫）
+                </td>
+            </tr>
+
+            <!-- Row 8: 用途 -->
+            <tr>
+                <td class="label-cell">用　　途</td>
+                <td colspan="3">
+                    <div class="checkbox-group">
+                        <label><input type="checkbox">押標金</label>
+                        <label><input type="checkbox">履約保證金</label>
+                        <label><input type="checkbox">保固保證金</label>
+                        <label><input type="checkbox">其他：<input type="text"
+                                style="border:none; border-bottom:1px solid #555; width:100px; outline:none; font-size:10pt; background:transparent;"></label>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- Row 9: 業績歸屬 -->
+            <tr>
+                <td class="label-cell">業績歸屬</td>
+                <td colspan="3">
+                    <div class="checkbox-group">
+                        <label><input type="checkbox">MACASE</label>
+                        <label><input type="checkbox">業務：<input type="text"
+                                style="border:none; border-bottom:1px solid #555; width:120px; outline:none; font-size:10pt; background:transparent;"></label>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- Row 10: 開立方式 -->
+            <tr>
+                <td class="label-cell" rowspan="2" style="vertical-align:top; padding-top:6px;">
+                    <div>開立方式</div>
+                    <div>（手續費　　元）</div>
+                </td>
+                <td colspan="3" style="padding: 4px 6px;">
+                    <div class="payment-row" style="gap:8px; font-size:9.5pt;">
+                        <label class="payment-option"><input type="checkbox">線上繳納（十萬↓手續費10元；十萬↑手續費20元）</label>
+                        <label class="payment-option"><input type="checkbox">銀行本支（手續費30元）</label>
+                        <label class="payment-option"><input type="checkbox">現金</label>
+                        <label class="payment-option"><input type="checkbox">匯款（手續費15元/30元）</label>
+                        <label class="payment-option"><input type="checkbox">公司支票（手續費10元）</label>
+                    </div>
+                    <div class="payment-row" style="gap:8px; font-size:9.5pt; margin-top:4px;">
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Footer -->
+        <div class="footer-row">
+            <label><input type="checkbox">得標（入存出保證金）</label>
+            <span style="margin:0 6px;"></span>
+            <label><input type="checkbox">未得標（存入銀行存款）</label>
+            <span class="red-bold">銀行本支背面需蓋章(須與票據抬頭印章相同)</span>
+        </div>
+        <div class="sign">
+            <div class="sign-option">申請人：<span></span></div>
+            <div class="">領取人：<span></span></div>
+        </div>
+        <div class="photocopy">
+            繳納證明/銀行本支票據影本：
+        </div>
+    </div>
+</body>
